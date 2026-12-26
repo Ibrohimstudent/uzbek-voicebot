@@ -1,3 +1,3 @@
 ,"WER, %","CER, %"
-whisper-small (base),,
-whisper-small + LoRA,,
+whisper-small (base),110.27295285359801,37.71516079632465
+whisper-small + LoRA,33.89578163771712,6.640122511485452
