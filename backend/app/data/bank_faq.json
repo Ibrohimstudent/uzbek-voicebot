@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "intent": "card_order",
+    "question": "Bank kartasini qanday buyurtma qilish mumkin?",
+    "answer": "Kartani bankning mobil ilovasi orqali onlayn buyurtma qilishingiz yoki yaqin filialga pasport bilan murojaat qilishingiz mumkin."
+  },
+  {
+    "id": 2,
+    "intent": "card_virtual",
+    "question": "Virtual karta ochish pullikmi va qanday ochiladi?",
+    "answer": "Virtual karta mobil ilovada bir necha daqiqada bepul ochiladi va undan onlayn to‘lovlar uchun darhol foydalanishingiz mumkin."
+  },
+  {
+    "id": 3,
+    "intent": "card_delivery",
+    "question": "Karta yetkazib berish xizmati qancha vaqt oladi?",
+    "answer": "Toshkent shahrida karta odatda bir-ikki ish kunida, viloyatlarda esa uch-besh ish kunida kuryer orqali yetkazib beriladi."
+  },
+  {
+    "id": 4,
+    "intent": "card_block",
+    "question": "Kartam yo‘qolib qoldi yoki o‘g‘irlandi, nima qilishim kerak?",
+    "answer": "Kartangizni darhol mobil ilova orqali bloklashingiz yoki call-markazga qo‘ng‘iroq qilib operator yordamida vaqtincha bloklashingiz kerak."
+  },
+  {
+    "id": 5,
+    "intent": "card_unblock",
+    "question": "Bloklangan kartani qanday qilib qayta ochish mumkin?",
+    "answer": "Agar kartani o‘zingiz mobil ilovadan bloklagan bo‘lsangiz, ilova orqali blokdan chiqarishingiz mumkin. Xavfsizlik sababli bloklangan bo‘lsa, shaxsingizni tasdiqlab filialga yoki call-markazga murojaat qiling."
+  },
+  {
+    "id": 6,
+    "intent": "card_pin_forgot",
+    "question": "Karta PIN-kodini unutib qo‘ydim, nima qilay?",
+    "answer": "Mobil ilovadagi karta sozlamalari bo‘limidan PIN-kodni qayta o‘rnatishingiz mumkin. Agar imkon bo‘lmasa, pasport bilan bank filialiga murojaat qiling."
+  },
+  {
+    "id": 7,
+    "intent": "card_pin_blocked",
+    "question": "PIN-kod uch marta noto‘g‘ri terildi va karta bloklandi, qanday ochaman?",
+    "answer": "Uch marta noto‘g‘ri PIN-kod terilganda karta xavfsizlik maqsadida bloklanadi. Uni mobil ilova orqali yoki bank filialiga murojaat qilib qayta faollashtirish mumkin."
+  },
+  {
+    "id": 8,
+    "intent": "card_balance",
+    "question": "Karta balansini qanday tekshirsam bo‘ladi?",
+    "answer": "Balansni bankning mobil ilovasida, bankomatda yoki SMS-xabarnoma xizmati orqali real vaqtda tekshirishingiz mumkin."
+  },
+  {
+    "id": 9,
+    "intent": "card_sms",
+    "question": "SMS-xabarnoma xizmatini qanday ulash yoki o‘chirish mumkin?",
+    "answer": "SMS-xabarnomani bankomat, mobil ilova yoki bank filiali orqali ulashingiz va istalgan vaqtda o‘chirishingiz mumkin."
+  },
+  {
+    "id": 10,
+    "intent": "card_expire",
+    "question": "Kartaning amal qilish muddati tugasa nima bo‘ladi?",
+    "answer": "Muddati tugagan karta avtomatik to‘xtaydi. Yangi karta ochish uchun mobil ilovadan buyurtma bering yoki filialga murojaat qiling, hisobdagi mablag‘ingiz saqlanib qoladi."
+  },
+  {
+    "id": 11,
+    "intent": "card_atm_eat",
+    "question": "Bankomat kartamni yutib qo‘ydi, nima qilishim kerak?",
+    "answer": "Avvalo bankomat raqami va manzilini yozib oling, kartani ilovada vaqtincha bloklang va pasport bilan bankomat tegishli bo‘lgan filialga murojaat qiling."
+  },
+  {
+    "id": 12,
+    "intent": "card_atm_no_cash",
+    "question": "Bankomat pul bermadi, lekin kartamdan pul yechib olindi",
+    "answer": "Bunday holatda mablag‘ odatda uch ish kunidan o‘n besh ish kunigacha avtomatik qaytadi. Tekshirish uchun bankomat raqami, vaqti va summani operatorga bildiring."
+  },
+  {
+    "id": 13,
+    "intent": "card_currency",
+    "question": "Chet elda so‘m kartasi bilan to‘lov qilsa bo‘ladimi?",
+    "answer": "Uzcard va Humo kartalari faqat O‘zbekiston hududida ishlaydi. Chet elda to‘lov qilish uchun Visa yoki Mastercard xalqaro kartalaridan foydalanishingiz kerak."
+  },
+  {
+    "id": 14,
+    "intent": "card_limit",
+    "question": "Karta bo‘yicha kunlik yoki oylik to‘lov limitini qanday o‘zgartiraman?",
+    "answer": "To‘lov va yechish limitlarini mobil ilovaning karta sozlamalari bo‘limidan o‘zingiz istagan miqdorga sozlashingiz mumkin."
+  },
+  {
+    "id": 15,
+    "intent": "card_close",
+    "question": "Bank kartasini qanday yopish mumkin?",
+    "answer": "Avval kartadagi barcha mablag‘ni boshqa hisobga o‘tkazing, so‘ng mobil ilova orqali yoki shaxsingizni tasdiqlovchi hujjat bilan filialga borib kartani yopishingiz mumkin."
+  },
+  {
+    "id": 16,
+    "intent": "loan_apply",
+    "question": "Onlayn kreditga qanday ariza topshirsa bo‘ladi?",
+    "answer": "Mobil ilovadagi kreditlar bo‘limiga kirib, summa va muddatni tanlang hamda pasport ma’lumotlaringiz bilan identifikatsiyadan o‘tib ariza yuboring."
+  },
+  {
+    "id": 17,
+    "intent": "loan_requirements",
+    "question": "Kredit olish uchun qanday hujjatlar talab qilinadi?",
+    "answer": "Onlayn mikroqarz uchun odatda faqat pasport yoki ID-karta yetarli bo‘ladi. Katta summadagi kreditlarda daromad ma’lumotnomasi va kafil talab qilinishi mumkin."
+  },
+  {
+    "id": 18,
+    "intent": "loan_rate",
+    "question": "Kredit foiz stavkasi qanday hisoblanadi?",
+    "answer": "Foiz stavkasi kredit turi, muddati va mijozning kredit tarixiga qarab belgilanadi. Aniq foizni ilovadagi kredit kalkulyatori orqali ko‘rishingiz mumkin."
+  },
+  {
+    "id": 19,
+    "intent": "loan_reject",
+    "question": "Nima uchun kredit arizam rad etildi?",
+    "answer": "Kredit arizasi kredit tarixidagi kechikishlar, mavjud qarz yuki yuqoriligi yoki daromad yetarli emasligi sababli rad etilishi mumkin. Bir oydan keyin qayta urinib ko‘rishingiz mumkin."
+  },
+  {
+    "id": 20,
+    "intent": "loan_repay",
+    "question": "Kreditni qanday to‘lash mumkin?",
+    "answer": "Kreditni bankning mobil ilovasi, to‘lov tizimlari, bankomatlar yoki bank filiali kassasi orqali oyma-oy to‘lashingiz mumkin."
+  },
+  {
+    "id": 21,
+    "intent": "loan_early_repay",
+    "question": "Kreditni muddatidan oldin yopsam jarima bo‘ladimi?",
+    "answer": "Aksariyat iste’mol kreditlari va mikroqarzlarni muddatidan oldin to‘liq yoki qisman yopish uchun hech qanday jarima olinmaydi."
+  },
+  {
+    "id": 22,
+    "intent": "loan_late",
+    "question": "Kredit to‘lovi kechiksa nima bo‘ladi?",
+    "answer": "To‘lov kechiksa shartnomaga muvofiq penya hisoblanadi va bu kredit tarixingizga salbiy ta’sir qilishi mumkin. Kechikish xavfi bo‘lsa, oldindan bankka murojaat qiling."
+  },
+  {
+    "id": 23,
+    "intent": "loan_restructure",
+    "question": "Kredit to‘lov grafigini o‘zgartirish yoki muddatini uzaytirish mumkinmi?",
+    "answer": "Moliyaviy qiyinchilik yuzaga kelsa, tasdiqlovchi hujjatlar bilan bankka ariza topshirib, kreditni qayta tuzish imkoniyatini ko‘rib chiqishlarini so‘rashingiz mumkin."
+  },
+  {
+    "id": 24,
+    "intent": "loan_check_debt",
+    "question": "Qolgan kredit qarzimni qayerdan ko‘rsam bo‘ladi?",
+    "answer": "Asosiy qarz qoldig‘i, foizlar va keyingi to‘lov sanasini mobil ilovadagi mening kreditlarim bo‘limida ko‘rishingiz mumkin."
+  },
+  {
+    "id": 25,
+    "intent": "loan_no_income",
+    "question": "Rasmiy ish joyim yo‘q, kredit olsam bo‘ladimi?",
+    "answer": "O‘zini o‘zi band qilgan shaxslar yoki karta aylanmasi mavjud mijozlar uchun maxsus onlayn mikroqarz takliflari bo‘lishi mumkin. Bu ilovadagi skoring natijasida aniqlanadi."
+  },
+  {
+    "id": 26,
+    "intent": "deposit_open",
+    "question": "Omonatni qanday ochish mumkin?",
+    "answer": "Omonatni mobil ilova orqali onlayn yoki yaqin bank filialiga borib bir necha daqiqada ochishingiz mumkin."
+  },
+  {
+    "id": 27,
+    "intent": "deposit_guarantee",
+    "question": "Bankdagi omonatlarim davlat tomonidan kafolatlanadimi?",
+    "answer": "Ha, tijorat banklaridagi jismoniy shaxslar omonatlari Fuqarolarning banklardagi omonatlarini kafolatlash fondi tomonidan qonunchilik doirasida kafolatlanadi."
+  },
+  {
+    "id": 28,
+    "intent": "deposit_interest",
+    "question": "Omonat foizlari qachon va qayerga tushadi?",
+    "answer": "Shartnoma shartlariga qarab foizlar har oy kartangizga o‘tkaziladi yoki omonat asosiy summasiga qo‘shib boriladi."
+  },
+  {
+    "id": 29,
+    "intent": "deposit_withdraw",
+    "question": "Omonatdagi pulni muddatidan oldin yechib olsam bo‘ladimi?",
+    "answer": "Ha, pulingizni istalgan vaqtda yechib olishingiz mumkin, biroq muddatidan oldin yopilganda hisoblangan foizlar shartnoma shartlariga ko‘ra qayta hisoblanadi."
+  },
+  {
+    "id": 30,
+    "intent": "deposit_topup",
+    "question": "Ochilgan omonatni yana to‘ldirib borsa bo‘ladimi?",
+    "answer": "Bu tanlangan omonat turiga bog‘liq. To‘ldirish imkoniyati bor omonatlarni mobil ilova orqali istalgan paytda ko‘paytirishingiz mumkin."
+  },
+  {
+    "id": 31,
+    "intent": "transfer_internal",
+    "question": "Kartadan kartaga pul o‘tkazish komissiyasi qancha?",
+    "answer": "Bankning o‘z ilovasi orqali ichki o‘tkazmalar odatda bepul yoki imtiyozli limit asosida amalga oshiriladi. Boshqa bank kartalariga o‘tkazishda komissiya ilovada oldindan ko‘rsatiladi."
+  },
+  {
+    "id": 32,
+    "intent": "transfer_stuck",
+    "question": "Pul o‘tkazdim, lekin oluvchiga tushmadi",
+    "answer": "O‘tkazmalar odatda bir necha soniyada yetib boradi. Agar pul yechilib tushmagan bo‘lsa, tranzaksiya raqami va chekini operatorga yuboring, holatni tekshirib beramiz."
+  },
+  {
+    "id": 33,
+    "intent": "transfer_wrong",
+    "question": "Adashib boshqa kartaga pul o‘tkazib yubordim, qaytarsa bo‘ladimi?",
+    "answer": "O‘tkazma tasdiqlangach uni bekor qilish qiyin. Darhol call-markazga murojaat qilib tranzaksiya ma’lumotlarini bering, shuningdek oluvchi bilan bog‘lanishga harakat qiling."
+  },
+  {
+    "id": 34,
+    "intent": "transfer_intl",
+    "question": "Chet elga qanday qilib pul o‘tkazish mumkin?",
+    "answer": "Xalqaro o‘tkazmalarni mobil ilova orqali yoki bank filiallarida SWIFT, Western Union, MoneyGram va boshqa pul o‘tkazma tizimlari orqali amalga oshirishingiz mumkin."
+  },
+  {
+    "id": 35,
+    "intent": "transfer_receive_intl",
+    "question": "Chet eldan kelgan pul o‘tkazmasini kartaga olsa bo‘ladimi?",
+    "answer": "Ha, ko‘plab xalqaro pul o‘tkazmalarini nazorat kodi orqali mobil ilovada to‘g‘ridan-to‘g‘ri kartangizga qabul qilib olishingiz mumkin."
+  },
+  {
+    "id": 36,
+    "intent": "app_login",
+    "question": "Mobil ilovaga kira olmayapman yoki SMS-kod kelmayapti",
+    "answer": "Internet aloqasi va telefon raqamingiz to‘g‘riligini tekshiring, ilovani yangilang. SMS-kod kelmasa bir daqiqa kutib qayta so‘rang."
+  },
+  {
+    "id": 37,
+    "intent": "app_myid",
+    "question": "Ilovada identifikatsiya ya’ni MyID dan o‘ta olmayapman",
+    "answer": "Yaxshi yoritilgan joyda turing, ko‘zoynak va niqobni yeching hamda kamerani yuzingizga to‘g‘ri tuting. Pasport ma’lumotlaringiz to‘g‘ri kiritilganiga ishonch hosil qiling."
+  },
+  {
+    "id": 38,
+    "intent": "app_phone_change",
+    "question": "Telefon raqamimni o‘zgartirmoqchiman, ilovada qanday yangilayman?",
+    "answer": "Xavfsizlik sababli moliyaviy telefon raqamini almashtirish uchun pasport bilan bank filialiga yoki bankomat orqali SMS-xabarnoma bo‘limiga murojaat qilish talab etiladi."
+  },
+  {
+    "id": 39,
+    "intent": "app_receipt",
+    "question": "Qilingan to‘lov chekini qayerdan topsam bo‘ladi?",
+    "answer": "Barcha to‘lov va o‘tkazmalarning elektron cheklari mobil ilovadagi amaliyotlar tarixi bo‘limida saqlanadi va ularni PDF ko‘rinishida yuklab olish mumkin."
+  },
+  {
+    "id": 40,
+    "intent": "currency_exchange",
+    "question": "Ilovada valyuta ayirboshlash kursi qanday va qachon ishlaydi?",
+    "answer": "Joriy kurslar mobil ilovaning valyuta bo‘limida ko‘rsatiladi. Onlayn konversiya xizmati dam olish kunlari ham yigirma to‘rt soat ishlaydi."
+  },
+  {
+    "id": 41,
+    "intent": "security_fraud",
+    "question": "Menga bank xodimiman deb qo‘ng‘iroq qilib SMS-kod so‘rashdi",
+    "answer": "Diqqat, bank xodimlari hech qachon SMS-kod, PIN-kod yoki karta CVV raqamini so‘ramaydi. Agar kodni aytib qo‘ygan bo‘lsangiz, darhol kartangizni bloklang."
+  },
+  {
+    "id": 42,
+    "intent": "security_phishing",
+    "question": "Shubhali havola orqali kartam ma’lumotlarini kiritib qo‘ydim",
+    "answer": "Darhol mobil ilovada kartangizni bloklang va undagi mablag‘ni xavfsiz hisobga o‘tkazing. Keyin yangi karta chiqarish uchun bankka murojaat qiling."
+  },
+  {
+    "id": 43,
+    "intent": "working_hours",
+    "question": "Bank filiallari qaysi vaqtgacha ishlaydi?",
+    "answer": "Bank filiallari odatda dushanbadan jumagacha soat to‘qqizdan o‘n sakkizgacha ishlaydi. Call-markaz va mobil ilova esa yigirma to‘rt soat ishlaydi."
+  },
+  {
+    "id": 44,
+    "intent": "branch_location",
+    "question": "Eng yaqin bank filiali yoki bankomatni qayerdan topaman?",
+    "answer": "Yaqin filial va bankomatlarning aniq manzilini mobil ilovadagi xarita bo‘limidan yoki bankning rasmiy veb-saytidan ko‘rishingiz mumkin."
+  },
+  {
+    "id": 45,
+    "intent": "payment_utility",
+    "question": "Kommunal to‘lovlarni ilovada komissiyasiz to‘lasa bo‘ladimi?",
+    "answer": "Ha, elektr, gaz, suv va boshqa kommunal xizmatlarni mobil ilova orqali navbatsiz va ko‘plab hollarda komissiyasiz to‘lashingiz mumkin."
+  },
+  {
+    "id": 46,
+    "intent": "cashback",
+    "question": "To‘lovlardan keshbek qanday hisoblanadi?",
+    "answer": "Belgilangan toifadagi to‘lovlar va xaridlar uchun keshbek har oyning yakunida yoki amaliyot tasdiqlangach mobil ilovadagi hamyoningizga tushadi."
+  },
+  {
+    "id": 47,
+    "intent": "account_statement",
+    "question": "Hisob raqamidan ko‘chirma yoki ma’lumotnoma qanday olinadi?",
+    "answer": "Elektron ko‘chirma va ma’lumotnomalarni mobil ilovadan yuklab olishingiz mumkin. Muhrli qog‘oz nusxa kerak bo‘lsa, bank filialiga murojaat qiling."
+  },
+  {
+    "id": 48,
+    "intent": "business_account",
+    "question": "Yuridik shaxs yoki YaTT uchun hisob raqam qanday ochiladi?",
+    "answer": "Biznes hisob raqamini ochish uchun davlat ro‘yxatidan o‘tganlik guvohnomasi va rahbar pasporti bilan filialga yoki sayt orqali onlayn ariza qoldiring."
+  },
+  {
+    "id": 49,
+    "intent": "business_terminal",
+    "question": "Do‘konim uchun to‘lov terminali va QR-to‘lovni qanday ulayman?",
+    "answer": "Ekvayring va QR-to‘lov xizmatini ulash uchun biznes hisob raqamingiz orqali mobil ilovada ariza qoldiring yoki korporativ bo‘limga murojaat qiling."
+  },
+  {
+    "id": 50,
+    "intent": "operator_connect",
+    "question": "Jonli operator bilan bog‘lanishim kerak",
+    "answer": "Sizni hozir mutaxassis operatorga ulayman. Iltimos, aloqada qoling va savolingizni qisqacha bayon eting."
+  }
+]

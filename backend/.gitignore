@@ -1,0 +1,6 @@
+.venv/
+.env
+models/*
+!models/.gitkeep
+__pycache__/
+.pytest_cache/

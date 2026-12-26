@@ -1,0 +1,19 @@
+# Python 3.12 or 3.13. The notebook needs transformers >= 5.
+# On Windows/macOS PyPI ships the CPU build of torch. For CPU on Linux (see Dockerfile) or for
+# an NVIDIA GPU, install torch first from https://download.pytorch.org/whl/<cpu|cuXXX>.
+torch==2.16.0
+transformers==5.27.1
+peft==0.22.0
+accelerate==1.16.0
+scikit-learn==1.10.0
+uztextnorm==0.6.0
+
+numpy==2.5.5
+scipy==1.18.1
+soundfile==0.14.0
+imageio-ffmpeg==0.8.2  # bundled ffmpeg, used only when no system ffmpeg is on PATH
+
+fastapi==0.168.5
+uvicorn==0.58.0
+python-multipart==0.0.37
+pydantic-settings==2.16.4
